@@ -70,6 +70,9 @@ body {
 .intro {
   font-size: 20px;
   max-width: 600px;
+  /* neutralize h1 UA defaults so rendering matches the previous <p> */
+  margin: 1em 0;
+  font-weight: 400;
 }
 
 .getintouch {
@@ -93,6 +96,9 @@ body {
 .section-title {
   color: #007bff;
   letter-spacing: 1px;
+  /* pin to previous <h3> rendering now that the tag is <h2> */
+  font-size: 1.17em;
+  margin: 1em 0;
 }
 
 #background .section-content {
