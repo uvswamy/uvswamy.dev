@@ -23,8 +23,8 @@ export type Experience = {
 
 export const social = {
   email: "veerabhadraswamy97@gmail.com",
-  github: "https://github.com/ultra-hash/",
-  codepen: "https://codepen.io/ultrahash/",
+  github: "https://github.com/uvswamy/",
+  codepen: "https://codepen.io/uvswamy/",
   linkedin: "https://www.linkedin.com/in/veerabhadra-swamy-uppu/",
 };
 
@@ -59,7 +59,7 @@ export const featuredProjects: Project[] = [
   {
     title: "URL Shortener API",
     period: "Oct 2023",
-    github: "https://github.com/ultra-hash/urlshortner-expressjs-api",
+    github: "https://github.com/uvswamy/urlshortner-expressjs-api",
     description:
       "Scalable, production-grade REST API that generates concise short URLs and equips users with key performance metrics to make informed, data-driven decisions.",
     features: [
@@ -75,7 +75,7 @@ export const featuredProjects: Project[] = [
   {
     title: "Web Hosting Platform",
     period: "Sep 2022",
-    github: "https://github.com/ultra-hash/webhosting-platform",
+    github: "https://github.com/uvswamy/webhosting-platform",
     description:
       "End-to-end web hosting platform empowering users to deploy and manage their own static or PHP-based dynamic websites. Combines secure authentication, automated infrastructure provisioning, and file delivery — each account gets up to 5 custom subdomains and an auto-provisioned, permission-scoped MySQL database.",
     features: [
@@ -95,7 +95,7 @@ export const featuredProjects: Project[] = [
     description:
       "Responsive, modern e-commerce experience inspired by Amazon and Flipkart — bringing a full retail flow online with secure, authenticated sessions.",
     url: "https://uvswamynxttrend.ccbp.tech/",
-    github: "https://github.com/ultra-hash/nxtTrends",
+    github: "https://github.com/uvswamy/nxtTrends",
     features: [
       "Built login, home, products, product-details, and cart pages with React Router, reusable components, and form inputs",
       "Persisted user session via JWT in local storage, authorizing every API call via request headers",
@@ -111,7 +111,7 @@ export const featuredProjects: Project[] = [
     description:
       "YouTube-inspired streaming platform with full authentication — browse Trending, Gaming, and Saved videos, search and play detailed video views, and toggle Light/Dark themes.",
     url: "https://uvswamynxtwatch.ccbp.tech/",
-    github: "https://github.com/ultra-hash/NxtWatch",
+    github: "https://github.com/uvswamy/NxtWatch",
     features: [
       "Implemented login, home, trending, gaming, and saved-videos pages with React Router, components, props, state, lists, event handlers, and form inputs",
       "Authenticated users via a login POST API call with username and password",

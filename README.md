@@ -1,4 +1,4 @@
-# ultrahash.in (v3)
+# uvswamy.dev (v3)
 
 Personal portfolio website for **Veerabhadra Swamy Uppu** — an engineer focused on designing, automating, integrating, deploying, and operating enterprise systems, with hands-on experience across Product Lifecycle Management (PLM), Windchill, CI/CD, and full-stack development.
 
@@ -35,7 +35,7 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Project Structure
 
 ```
-ultrahash.in/
+uvswamy.dev/
 ├── app/
 │   ├── layout.tsx        # Root layout + global metadata & Poppins font
 │   ├── page.tsx          # Home page (background, experience, skills, projects, badges, footer)
@@ -56,6 +56,6 @@ ultrahash.in/
 ## Contact
 
 - Email: `veerabhadraswamy97@gmail.com`
-- GitHub: [ultra-hash](https://github.com/ultra-hash/)
-- CodePen: [ultrahash](https://codepen.io/ultrahash/)
+- GitHub: [uvswamy](https://github.com/uvswamy/)
+- CodePen: [uvswamy](https://codepen.io/uvswamy/)
 - LinkedIn: [veerabhadra-swamy-uppu](https://www.linkedin.com/in/veerabhadra-swamy-uppu/)
